@@ -1,6 +1,6 @@
-# Cathedral Image Media — website
+# CI Media Marketing — website
 
-Marketing-agency site for Cathedral Image Media. Five pages, hand-authored HTML and CSS,
+Marketing-agency site for CI Media Marketing. Five pages, hand-authored HTML and CSS,
 no framework and no build step. Deployed on Vercel, versioned on GitHub.
 
 Live: https://cathedral-image-media.vercel.app

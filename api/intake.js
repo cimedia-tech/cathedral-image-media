@@ -1,4 +1,4 @@
-/* Cathedral Image Media — enquiry intake.
+/* CI Media Marketing — enquiry intake.
    Zero dependencies. Forwards to a webhook if configured, otherwise tells the
    front end to fall back to email. Never claims success it cannot verify. */
 

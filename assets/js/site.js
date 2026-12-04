@@ -1,4 +1,4 @@
-/* Cathedral Image Media — interaction layer. No dependencies. */
+/* CI Media Marketing — interaction layer. No dependencies. */
 (() => {
   const $  = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
