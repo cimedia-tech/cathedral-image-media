@@ -3,3 +3,4 @@ PROFILE.md
 README.md
 *.md
 .gitignore
+_pins/
